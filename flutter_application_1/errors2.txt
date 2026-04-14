@@ -1,0 +1,8 @@
+Analyzing flutter_application_1...
+
+   info - lib\providers\Login_provider.dart:1:1 - The file name 'Login_provider.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style. - file_names
+   info - lib\screens\Login_screen.dart:1:1 - The file name 'Login_screen.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style. - file_names
+   info - lib\screens\Login_screen.dart:13:20 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - lib\screens\Login_screen.dart:93:25 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+
+4 issues found.
